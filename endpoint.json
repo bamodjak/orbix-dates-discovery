@@ -2,11 +2,11 @@
   "service": "Orbix Dates direct endpoint discovery",
   "bot": "@OrbixDatesBot",
   "bot_id": 9163954047,
-  "origin": "https://drtgq-87-81-233-74.run.pinggy-free.link",
-  "ep": "https://drtgq-87-81-233-74.run.pinggy-free.link/api/agent-save",
-  "mail": "https://drtgq-87-81-233-74.run.pinggy-free.link/api/agent-mail",
-  "sync": "https://drtgq-87-81-233-74.run.pinggy-free.link/api/agent-sync",
+  "origin": "https://ettbx-2a04-4e41-0-77a4--f32-77a4.free.pinggy.net",
+  "ep": "https://ettbx-2a04-4e41-0-77a4--f32-77a4.free.pinggy.net/api/agent-save",
+  "mail": "https://ettbx-2a04-4e41-0-77a4--f32-77a4.free.pinggy.net/api/agent-mail",
+  "sync": "https://ettbx-2a04-4e41-0-77a4--f32-77a4.free.pinggy.net/api/agent-sync",
   "public_key_fingerprint_sha256_spki": "21e6a571047313569321cd909028164edbf6619fea004b8441ed3593ff3126c3",
   "rule": "DIRECT default (owner computer). Verify sha256(SPKI public_key_pem from GET ep) equals this fingerprint and bot_id=9163954047 before use. Worker relay fallback only if direct+discovery unreachable.",
-  "updated_at": "2026-12-20T23:01:59.701451+00:00"
+  "updated_at": "2026-12-21T18:48:04.888319+00:00"
 }
